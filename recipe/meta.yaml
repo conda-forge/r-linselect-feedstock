@@ -3,7 +3,7 @@
 
 package:
   name: r-linselect
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b9c64b48e2cf08cc533a54311c43c48d427f27bc39fe2154630b43236db4f517
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
